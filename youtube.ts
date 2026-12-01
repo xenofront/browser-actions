@@ -1,6 +1,12 @@
 // https://www.youtube.com/*
 
-const watchElements = ['#actions', '#subscribe-button', '.ytp-cards-teaser', 'ytd-feed-nudge-renderer'];
+const watchElements = [
+  '#actions', 
+  '#subscribe-button', 
+  '.ytp-cards-teaser', 
+  'ytd-feed-nudge-renderer', 
+  '#page-header-banner'
+];
 const observer = new MutationObserver(() => {
   const elements = document.querySelectorAll(watchElements.join(','));
   if (elements.length) {
